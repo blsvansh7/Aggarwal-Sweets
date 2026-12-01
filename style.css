@@ -1,0 +1,115 @@
+/* Simple Beginner CSS for Personal Resume Website */
+
+/* Body & General Setup */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Centered Main Container */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #1a365d;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #333333;
+    font-size: 1.1rem;
+    margin-top: 0;
+}
+
+/* Horizontal Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #1a365d;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* White Content Boxes */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Headings inside Cards */
+h2 {
+    color: #1a365d;
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #1a365d;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 1.05rem;
+}
+
+/* Paragraphs & Text */
+p {
+    color: #333333;
+    margin: 5px 0;
+}
+
+.card-item {
+    margin-bottom: 15px;
+}
+
+/* Skills List */
+ul {
+    margin: 0;
+    padding-left: 25px;
+}
+
+li {
+    color: #333333;
+    margin-bottom: 6px;
+}
+
+/* Contact Links & IDs */
+a {
+    color: #1a365d;
+}
+
+#about p {
+    font-size: 1rem;
+}
+
+#contact p {
+    margin: 8px 0;
+}
